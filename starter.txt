@@ -71219,3 +71219,14 @@ configManager
 /tmp/.aws/credentials
 /vendor/.aws/credentials
 /vendor/aws/credentials
+.lfsconfig
+.mailmap
+.git-blame-ignore-revs
+.gitmessage
+.github
+.gitlab
+.gitea 
+.forgejo
+.bitbucket
+.build.yml
+.gitkeep
